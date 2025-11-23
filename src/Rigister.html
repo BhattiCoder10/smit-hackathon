@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link href="./output.css" rel="stylesheet">
+    <title>Rigister Page</title>
+</head>
+<body class="bg-gray-100 min-h-screen flex items-center justify-center">
+    
+    <div>
+        <h1 class="text-3xl font-bold underline text-center mt-10">
+            Rigister Page
+        </h1>
+
+        <div class="flex justify-center mt-10">
+            <a href="login.html" class="px-4 py-2 bg-blue-500 text-white rounded hover:bg-blue-700">Login</a>
+        </div>
+
+        <div class="mt-10 text-center text-gray-600">
+            <p>This is the rigister page. Please fill in your details to create an account.</p>      
+        </div>
+
+        <div>
+            <img src="Social media app logo.png" alt="Social Media Illustration" class="mx-auto mt-10 w-2xs">
+        </div>
+
+        <div class="w-full max-w-md bg-white p-10 rounded-xl shadow-lg mt-1.5" >
+            
+  <h2 class="text-2xl font-bold text-gray-800 text-center mb-6">
+    Create an Account
+  </h2>
+
+  <form class="space-y-4" id="registerForm">
+
+    <div>
+      <label class="block text-gray-700 font-medium">Full Name</label>
+      <input type="text" id="name" required
+        class="w-full mt-2 px-5 py-3 border border-gray-300 rounded-lg 
+               focus:ring-2 focus:ring-blue-500 outline-none"
+        placeholder="Enter your name">
+    </div>
+
+    <div>
+      <label class="block text-gray-700 font-medium">Email Address</label>
+      <input type="email" id="email" required
+        class="w-full mt-2 px-5 py-3 border border-gray-300 rounded-lg 
+               focus:ring-2 focus:ring-blue-500 outline-none"
+        placeholder="Enter your email">
+    </div>
+
+    <div>
+      <label class="block text-gray-700 font-medium">Password</label>
+      <input type="password" id="password" required
+        class="w-full mt-2 px-5 py-3 border border-gray-300 rounded-lg 
+               focus:ring-2 focus:ring-blue-500 outline-none"
+        placeholder="Enter password">
+    </div>
+
+    <div>
+      <label class="block text-gray-700 font-medium">Confirm Password</label>
+      <input type="password" id="confirmPassword" required
+        class="w-full mt-2 px-5 py-3 border border-gray-300 rounded-lg 
+               focus:ring-2 focus:ring-blue-500 outline-none"
+        placeholder="Confirm password">
+    </div>
+
+    <button
+      class="w-full bg-blue-600 text-white py-3 rounded-lg font-semibold 
+             hover:bg-blue-700 transition">
+      Register
+    </button>
+
+  
+ <p class="text-center text-gray-600 text-sm mt-4">
+      Already have an account? 
+      <a href="login.html" class="text-blue-600 font-medium hover:underline">Login</a>
+    </p>
+
+
+  </form>
+
+    </div>
+
+    <script src="app.js"></script>
+
+</body>
+</html>

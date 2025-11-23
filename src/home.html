@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Social Media App</title>
+    <link href="./output.css" rel="stylesheet">
+</head>
+
+<body class="bg-gray-100 p-4">
+
+    <!-- TOP BAR -->
+    <div class="flex items-center justify-between bg-white p-4 rounded shadow">
+
+        <!-- Logo -->
+        <div class="flex items-center space-x-2">
+            <img src="Social media app logo.png" class="w-12 h-12 rounded-full" alt="Logo">
+            <h1 class="text-xl font-bold">MySocial</h1>
+        </div>
+
+        <!-- Search -->
+        <input 
+            id="searchInput"
+            type="text"
+            placeholder="Search posts..."
+            class="w-1/2 p-2 rounded-lg border border-gray-300"
+        />
+    </div>
+
+    <!-- CREATE POST -->
+    <div class="max-w-xl mx-auto bg-white p-5 rounded-lg shadow mt-5">
+
+        <textarea 
+            id="postText"
+            placeholder="What's on your mind?"
+            class="w-full p-3 border rounded-lg"
+        ></textarea>
+
+        <input id="fileInput" type="file" class="mt-2" />
+
+        <button 
+            id="postBtn"
+            class="w-full bg-blue-600 text-white mt-3 py-2 rounded-lg">
+            Post
+        </button>
+
+    </div>
+
+    <!-- POSTS LIST -->
+    <div id="postsContainer" class="max-w-xl mx-auto mt-5 space-y-4"></div>
+
+    <script src="app.js"></script>
+</body>
+</html>
